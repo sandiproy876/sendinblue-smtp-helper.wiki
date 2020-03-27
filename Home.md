@@ -18,7 +18,7 @@ $email = new myMailer();
 $email->from('sender@domain.com', 'Sender Name'); //Sender Name is optional
 $email->subject('Confirmation Mail'); //Email Subject, required
 $email->content('Hello, this is email content!'); //Your HTML content for the email body, required
-$email->send('receiver@domain.com', 'Receiver Name'); //Receiver Name is not required
+$email->send('receiver@domain.com', 'Receiver Name'); //Receiver Name is not mandatory
 ?>
 ```
 
