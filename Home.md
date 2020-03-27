@@ -9,8 +9,7 @@ Step 2. Use the class as follow-
 
 Example 1:
 ```php
-<?php
-use Wstory\Mail\Mail as myMailer;
+use SendinBlueHelper\Mail\Mail as myMailer;
 
 require_once 'class.mail.php';
 
@@ -19,12 +18,11 @@ $email->from('sender@domain.com', 'Sender Name'); //Required when not using temp
 $email->subject('Confirmation Mail'); //Email Subject, required
 $email->content('Hello, this is email content!'); //Required when not using template, Your HTML content for the email body, required
 $email->send('receiver@domain.com', 'Receiver Name'); //Receiver Name is not mandatory
-?>
+
 ```
 Example 2: Using Template
 ```php
-<?php
-use Wstory\Mail\Mail as myMailer;
+use SendinBlueHelper\Mail\Mail as myMailer;
 
 require_once 'class.mail.php';
 
@@ -33,7 +31,7 @@ $email->template(TEMPLATE_ID); //Your template id from sendinblue dashboard
 $email->params(array()); //Template parameters, if you require
 $email->addTo(array(['name' => 'John Doe', 'email' => 'john@domain.com'], ['email' => 'doe@domain.com'])); //User name is not mandatory
 $email->send(); //you also can add receiver here, see example 1
-?>
+
 ```
 <b>Note. When using template, you don't need to set sender, subject, content. These will be igonored.</b> <br>
 <br>
